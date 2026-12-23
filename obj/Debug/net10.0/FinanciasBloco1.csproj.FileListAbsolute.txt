@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Code\FinanciasBloco1\bin\Debug\net10.0\FinanciasBloco1.exe
+C:\Users\User\Desktop\Code\FinanciasBloco1\bin\Debug\net10.0\FinanciasBloco1.deps.json
+C:\Users\User\Desktop\Code\FinanciasBloco1\bin\Debug\net10.0\FinanciasBloco1.runtimeconfig.json
+C:\Users\User\Desktop\Code\FinanciasBloco1\bin\Debug\net10.0\FinanciasBloco1.dll
+C:\Users\User\Desktop\Code\FinanciasBloco1\bin\Debug\net10.0\FinanciasBloco1.pdb
+C:\Users\User\Desktop\Code\FinanciasBloco1\obj\Debug\net10.0\FinanciasBloco1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Code\FinanciasBloco1\obj\Debug\net10.0\FinanciasBloco1.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Code\FinanciasBloco1\obj\Debug\net10.0\FinanciasBloco1.AssemblyInfo.cs
+C:\Users\User\Desktop\Code\FinanciasBloco1\obj\Debug\net10.0\FinanciasBloco1.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Code\FinanciasBloco1\obj\Debug\net10.0\FinanciasBloco1.dll
+C:\Users\User\Desktop\Code\FinanciasBloco1\obj\Debug\net10.0\refint\FinanciasBloco1.dll
+C:\Users\User\Desktop\Code\FinanciasBloco1\obj\Debug\net10.0\FinanciasBloco1.pdb
+C:\Users\User\Desktop\Code\FinanciasBloco1\obj\Debug\net10.0\FinanciasBloco1.genruntimeconfig.cache
+C:\Users\User\Desktop\Code\FinanciasBloco1\obj\Debug\net10.0\ref\FinanciasBloco1.dll
